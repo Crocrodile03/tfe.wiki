@@ -9,7 +9,7 @@ L'utilisateur principal du système est un propriétaire de chien qui souhaite p
 L'objectif prinicpal est que le produit soit utilisable dans un maximum de milieu (urbain, rural, forestier, balnéaire, etc). Il doit aussi être prévenu quand son chien quitte son domicile et qu'il ne se trouve pas avec lui. Il peut accéder à un historique de promenade effectuée avec un moyen de pouvoir suivre une progression au cours du temps. En cas de perte l'utilisateur peut partage la localisation temporairement d'un de ses chiens à un autre utilisateur.
 Le projet se veut utilisable par n'importe qui et open source. 
 
-3. Périmètre et limites
+## 3. Périmètre et limites
 Dans un premier temps le produit doit fonctionner partout en Belgique. Il devrait aussi fonctionner dans les pays frontalier à la Belgique, la France, l'Allemangne, les Pays-Bas, le Luxembourg et pour finir dans toute l'Europe.
 Il doit fonctionner dans tout les milieux extérieurs.
 Les utilisateurs sont toute personne qui possède un chien et qui veut connaître sa position et l'évolution du temps/distance de promnade avec un téléphone assez récent et à jour. (Les appareils apple ne seront peut-être pas pris en compte).
